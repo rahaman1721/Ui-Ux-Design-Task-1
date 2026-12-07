@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Food Delivery Mobile App UI/UX" />
+</div>
+
 # Food Delivery & Restaurant Discovery — Mobile App UI/UX Design
 
 [![Design](https://img.shields.io/badge/Figma-Mobile_UI%2FUX-F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
